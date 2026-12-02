@@ -1,0 +1,6 @@
+torch>=2.4.0
+transformers>=5.17
+accelerate
+pillow
+gguf
+diffusers @ git+https://github.com/huggingface/diffusers
