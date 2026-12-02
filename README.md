@@ -1,4 +1,21 @@
-# Run Qwen Image 2.1 Locally
+<p align="center">
+  <img src="assets/hero.png" alt="Run Qwen Image 2.1 locally" width="100%">
+</p>
+
+<h1 align="center">Run Qwen Image 2.1 Locally</h1>
+
+<p align="center">
+  <a href="https://thechatr.ai/?fpr=chris-4d46ca"><img src="https://img.shields.io/badge/Try%20it%20hosted-Click%20here-7c3aed?style=for-the-badge" alt="Try it hosted"></a>
+  <img src="https://img.shields.io/github/stars/cporter202/run-qwen-image-locally?style=flat-square" alt="GitHub stars">
+  <img src="https://img.shields.io/github/forks/cporter202/run-qwen-image-locally?style=flat-square" alt="GitHub forks">
+  <img src="https://img.shields.io/github/license/cporter202/run-qwen-image-locally?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/ComfyUI-0.37%2B-111111?style=flat-square" alt="ComfyUI">
+  <img src="https://img.shields.io/badge/Diffusers-QwenImage21-FF6F00?style=flat-square" alt="Diffusers">
+</p>
+
+<p align="center"><strong>Generate images with Qwen Image 2.1, on your own machine, or skip the setup and use it hosted in minutes.</strong></p>
+
 
 Affiliate disclosure: this repo contains an affiliate link to Chatr AI. If you use that link and buy something, I may earn a commission at no extra cost to you.
 
@@ -6,7 +23,7 @@ Affiliate disclosure: this repo contains an affiliate link to Chatr AI. If you u
 
 Want to use Qwen Image 2.1 right now, with no GPU, no downloads, and no setup?
 
-Try the hosted version here: https://thechatr.ai/?fpr=chris-4d46ca
+Try the hosted version here: [**Click here to try it hosted**](https://thechatr.ai/?fpr=chris-4d46ca)
 
 That is the fastest way to use it. Click the link, sign up, and start generating.
 
@@ -21,7 +38,7 @@ That is the fastest way to use it. Click the link, sign up, and start generating
 
 Most people should use the hosted link above. It skips all of the setup below.
 
-Don't want to set up a GPU? Try the hosted version here: https://thechatr.ai/?fpr=chris-4d46ca
+Don't want to set up a GPU? Try the hosted version here: [Click here to try the hosted version](https://thechatr.ai/?fpr=chris-4d46ca)
 
 ## What this is
 
@@ -54,7 +71,7 @@ You also need disk space for the files you pick. The ChatR transformer files ran
 
 ComfyUI 0.37.0 or newer adds native Qwen Image 2.1 support. The ChatR BF16 ComfyUI workflow was verified with ComfyUI 0.39.0 and frontend 1.53.6.
 
-Stuck already? Skip the setup and use the hosted version here: https://thechatr.ai/?fpr=chris-4d46ca
+Stuck already? Skip the setup and use the hosted version here: [Click here to skip the setup](https://thechatr.ai/?fpr=chris-4d46ca)
 
 ## Pick a build
 
@@ -208,7 +225,7 @@ If generation is slow, that is expected at 35 steps on a consumer card. The Turb
 
 Keep VAE tiling off for this model. ChatR Labs notes that tiled decoding adds visible vertical colour streaks.
 
-Still stuck? Skip the setup and use the hosted version here: https://thechatr.ai/?fpr=chris-4d46ca
+Still stuck? Skip the setup and use the hosted version here: [Click here to use the hosted version](https://thechatr.ai/?fpr=chris-4d46ca)
 
 ## What this repo does not do
 
@@ -226,7 +243,7 @@ Note: scripts/run.py follows the published ChatR Labs code, but it has only been
 
 ## Try it hosted
 
-Don't want to set up a GPU? Try the hosted version here: https://thechatr.ai/?fpr=chris-4d46ca
+Don't want to set up a GPU? Try the hosted version here: [Click here to try it hosted](https://thechatr.ai/?fpr=chris-4d46ca)
 
 That is an affiliate link. If you use it and buy something, I may earn a commission at no extra cost to you.
 
